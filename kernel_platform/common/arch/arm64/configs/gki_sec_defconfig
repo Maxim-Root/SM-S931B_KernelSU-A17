@@ -30,37 +30,35 @@ CONFIG_USB_NET_SMSC75XX=m
 CONFIG_USB_NET_SMSC95XX=m
 
 
-CONFIG_UH=y
+# CONFIG_UH is not set # nocheck: disabled for KernelSU root
 
 
 
 
-CONFIG_RKP=y
+# CONFIG_RKP is not set # nocheck: disabled for KernelSU root
 
 
 
 
-CONFIG_KDP=y
+# CONFIG_KDP is not set # nocheck: disabled for KernelSU root
 
 
 
 
-CONFIG_FIVE=y
+# CONFIG_FIVE is not set # nocheck: disabled for KernelSU root
 
 
 
 
-CONFIG_PROCA=y
+# CONFIG_PROCA is not set # nocheck: disabled for KernelSU root
 
 
 
 
-CONFIG_PROCA_S_OS=y
 
 
 
 
-CONFIG_PROCA_CERTIFICATES_DB=y
 
 
 
@@ -75,12 +73,10 @@ CONFIG_PROCA_CERTIFICATES_DB=y
 
 
 
-CONFIG_FIVE_GKI_10=y
 
 
 
 
-CONFIG_PROCA_GKI_10=y
 
 
 
@@ -175,32 +171,27 @@ CONFIG_GAF_V6=y
 
 
 
-CONFIG_SECURITY_DEFEX=y
+# CONFIG_SECURITY_DEFEX is not set # nocheck: disabled for KernelSU root
 
 
 
 
-CONFIG_SECURITY_DEFEX_USER=y
 
 
 
 
-CONFIG_SECURITY_DEFEX_DTM=y
 
 
 
 
-CONFIG_SECURITY_DEFEX_IMR=y
 
 
 
 
-CONFIG_SECURITY_DEFEX_IMR_V2=y
 
 
 
 
-CONFIG_SECURITY_DEFEX_LINK_PROTECTION=y
 
 
 
@@ -347,3 +338,15 @@ CONFIG_EXT4_FS_POSIX_ACL=y
 
 
 
+
+# --- KernelSU + SUSFS (root + скрытие root) ---
+CONFIG_KSU=y
+CONFIG_KSU_SUSFS=y
+CONFIG_KSU_SUSFS_SUS_PATH=y
+CONFIG_KSU_SUSFS_SUS_MOUNT=y
+CONFIG_KSU_SUSFS_SUS_KSTAT=y
+CONFIG_KSU_SUSFS_SPOOF_UNAME=y
+CONFIG_KSU_SUSFS_ENABLE_LOG=y
+CONFIG_KSU_SUSFS_HIDE_KSU_SUSFS_SYMBOLS=y
+CONFIG_KSU_SUSFS_SPOOF_CMDLINE_OR_BOOTCONFIG=y
+CONFIG_KSU_SUSFS_OPEN_REDIRECT=y
