@@ -1,0 +1,22 @@
+# Build artifacts
+/out/
+/kernel_platform/out/
+/kernel_platform/bazel-*
+/device/
+/vendor/qcom/opensource/**/*.o
+*.ko
+*.mod
+*.mod.c
+*.cmd
+
+# Toolchains — download them separately, see scripts/00_fetch_prebuilts.sh
+/kernel_platform/prebuilts/
+
+# Local build state
+.bazelrc.user
+/kernel_platform/common/localversion
+*.orig
+*.rej
+*.bak
+__pycache__/
+*.pyc
