@@ -40,8 +40,8 @@ Stock **SM-S931B** kernel with **KernelSU** root and **SUSFS** root hiding, buil
 | [`official`](../../tree/official) | Unmodified Samsung source from `SM-S931B_17_Opensource.zip`. Also tagged [`official`](../../releases/tag/official). |
 | [`kernelsu`](../../tree/kernelsu) | The same source with KernelSU + SUSFS integrated. This branch. |
 
-The difference between the two branches is exactly four commits — nothing else is
-touched. [Compare them here.](../../compare/official...kernelsu)
+The difference between the two branches is four source commits plus this README
+and the build scripts — nothing else is touched. [Compare them here.](../../compare/official...kernelsu)
 
 ## What is changed
 
